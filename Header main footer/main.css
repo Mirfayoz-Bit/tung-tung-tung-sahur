@@ -1,0 +1,40 @@
+.fazi {
+    color: black;
+    display: flex;
+    gap: 20px;
+
+}
+.b1 {
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.b2 {
+    width: 360px;
+    height: 250px;
+    color: black;
+    font-size: 10px;
+    background-color: red;
+   text-align: center;
+
+}
+.o2 {
+    display: flex;
+    gap: 130px;
+}
+.b3{
+    width: 360px;
+    height: 250px;
+    color: black;
+    font-size: 10px;
+    background-color: red;
+    text-align: center;
+    
+}
+.sigma{
+    color: black;
+    display: flex;
+    gap: 20px;
+
+}
